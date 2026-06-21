@@ -1,0 +1,1238 @@
+====================================================================================================
+RUN STARTED : 2026-06-21 18:23:19
+====================================================================================================
+TOTAL APPROVED REQUESTS : 45474
+[INSERTED] request_id=64 policy_number=P/Misc/SME/01/2025/89697
+[INSERTED] request_id=51 policy_number=P/MOT/CPM/01/2025/80817
+[ERROR] request_id=86 segment_code=P/GA/CT/01/2023/748265/R1-E3 segment_id=1485171 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=87 segment_code=P/MOT/CPM/01/2024/77784/R1 segment_id=1485219 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=98 segment_code=P/MAR/MC/04/2025/791 segment_id=1485212 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=99 segment_code=P/MOT/CPM/01/2024/77761/R1 segment_id=1485213 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=100 segment_code=C/01/Misc/0CR/01/2025/11011 segment_id=739389 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=120 segment_code=P/MOT/CPM/01/2021/60974/R4 segment_id=1485254 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=127 segment_code=P/MOT/CPM/01/2024/77740/R1-E1 segment_id=1485282 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=135 segment_code=P/MOT/CPM/01/2025/80827 segment_id=1485276 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=163 segment_code=P/FR/FP/03/2024/90394/R1 segment_id=1485340 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=178 policy_number=P/GA/PL/01/2024/748308/R1
+[ERROR] request_id=190 segment_code=P/MOT/CPM/01/2025/80815-E1 segment_id=1485377 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=198 segment_code=P/FR/FP/02/2018/6811/R2 segment_id=1485384 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=200 segment_code=P/GA/FG/01/2025/748886 segment_id=1485387 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=211 segment_code=P/GA/FG/01/2025/748880 segment_id=1485300 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=229 segment_code=01-2025-FR-FP-5125 segment_id=1484568 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=240 segment_code=01-2025-FR-FP-5136 segment_id=1484606 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=241 segment_code=01-2025-FR-FP-5137 segment_id=1484607 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=242 segment_code=01-2025-FR-FP-5138 segment_id=1484610 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=259 segment_code=01-2025-FR-FP-5156 segment_id=1484693 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=274 segment_code=01-2025-Misc-SME-6727 segment_id=1484953 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=275 segment_code=01-2025-Misc-SME-6728 segment_id=1484957 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=276 segment_code=01-2025-Misc-SME-6729 segment_id=1484960 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=277 segment_code=01-2025-MOT-CCM-8501 segment_id=1484660 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=284 segment_code=01-2025-Misc-SME-6731 segment_id=1485314 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=285 segment_code=01-2025-FR-PV-5082 segment_id=1484728 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=286 segment_code=01-2025-FR-PAR-4988 segment_id=1484726 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=287 segment_code=01-2025-FR-PAR-4987 segment_id=1484719 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=288 segment_code=01-2025-FR-PV-5083 segment_id=1485404 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=289 segment_code=01-2025-FR-PV-5084 segment_id=1485405 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=291 segment_code=01-2025-FR-FP-5165 segment_id=1485407 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=293 segment_code=01-2025-GA-FG-1613 segment_id=1484800 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=296 segment_code=P/MOT/CPM/11/2025/46429 segment_id=1485418 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=297 segment_code=P/MOT/CPM/09/2024/447/R1-E1 segment_id=1485420 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=300 segment_code=P/Misc/SME/01/2025/89706 segment_id=1485386 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=302 segment_code=P/Misc/SME/01/2025/89702 segment_id=1485279 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=303 segment_code=P/FR/FP/06/2025/23313 segment_id=1485080 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=305 segment_code=P/FR/HC/05/2023/702/R2 segment_id=1485425 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=306 segment_code=P/FR/FP/03/2018/25683/R7 segment_id=1485435 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=308 segment_code=P/MOT/CPM/04/2016/1437/R8-E1 segment_id=1485434 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=310 segment_code=P/Misc/SME/01/2025/89705 segment_id=1485381 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=313 policy_number=P/MOT/CPM/07/2021/268/R3
+[ERROR] request_id=316 segment_code=P/GA/PL/01/2025/748894 segment_id=1485449 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=318 segment_code=P/MOT/CPM/11/2025/46429-E1 segment_id=1485458 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=319 policy_number=P/MOT/CPM/01/2025/80834
+[ERROR] request_id=320 segment_code=P/FR/FP/03/2018/38358/R6 segment_id=1485465 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=321 segment_code=P/GA/AL/01/2025/748895 segment_id=1485464 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=324 segment_code=P/GA/EL/01/2025/748896 segment_id=1485481 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=325 segment_code=P/MOT/CPM/01/2021/60663/R4 segment_id=1485447 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=326 segment_code=P/MOT/CPM/01/2019/48973/R6 segment_id=1485440 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=10123 segment_code=P/FR/FP/01/2022/73096-E1 segment_id=1495311 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=59 segment_code=P/MAR/MC/01/2025/19330 segment_id=1485111 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=70 segment_code=P/MAR/MC/04/2025/790 segment_id=1485157 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=73 policy_number=P/MOT/CPM/01/2024/77771/R1
+[ERROR] request_id=53 segment_code=P/Misc/SME/01/2025/89645-E1 segment_id=1485155 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=58 segment_code=P/FR/FP/01/2021/70371-E1 segment_id=1485153 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=79 segment_code=P/MOT/CPM/01/2025/80819 segment_id=1485156 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=80 segment_code=P/FR/FP/01/2015/15095/R9-E2 segment_id=1485163 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=81 policy_number=P/FR/FP/09/2022/1889/R2
+[ERROR] request_id=82 segment_code=P/FR/FP/09/2023/1899/R2 segment_id=1481141 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=83 segment_code=P/FR/FP/09/2022/1455/R3 segment_id=1481011 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=85 segment_code=P/FR/FP/03/2022/53788/R3 segment_id=1485210 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=88 segment_code=P/Misc/SME/01/2025/89698 segment_id=1485177 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=101 segment_code=P/Misc/SME/01/2025/89700 segment_id=1485233 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=102 segment_code=P/FR/FP/03/2022/53824/R3 segment_id=1485234 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=118 segment_code=P/GA/CDTAX/01/2025/748875 segment_id=1485204 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=125 policy_number=P/MOT/CPM/01/2023/74768/R2
+[ERROR] request_id=134 segment_code=P/FR/FP/01/2019/54914/R5 segment_id=1485273 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=154 segment_code=P/Misc/SME/03/2025/110264 segment_id=1485327 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=158 policy_number=P/FR/BL/01/2025/77154
+[ERROR] request_id=159 segment_code=P/FR/FP/03/2022/53859/R3 segment_id=1485337 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=170 segment_code=P/FR/FP/01/2025/77124-E2 segment_id=1485352 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=179 segment_code=P/FR/FP/03/2022/53801/R3 segment_id=1485366 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=216 segment_code=P/GA/FG/01/2025/748891 segment_id=1485399 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=290 segment_code=01-2025-FR-FP-5166 segment_id=1485408 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=292 segment_code=01-2025-GA-FG-1617 segment_id=1484832 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=294 segment_code=01-2025-GA-CT-1614 segment_id=1484813 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=295 segment_code=01-2025-GA-CT-1618 segment_id=1484834 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=298 segment_code=P/MOT/CPM/01/2022/69723/R3-E1 segment_id=1485422 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=299 policy_number=P/MOT/CPM/01/2025/80833
+[INSERTED] request_id=307 policy_number=P/Misc/SME/03/2025/110266
+[INSERTED] request_id=312 policy_number=P/Misc/SME/01/2025/89704
+[ERROR] request_id=323 segment_code=P/FR/FP/01/2025/77050-E2 segment_id=1485470 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=327 segment_code=P/Misc/SME/01/2025/89703 segment_id=1485321 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=329 segment_code=P/MAR/MC/01/2025/19332 segment_id=1485211 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=331 segment_code=P/FR/FP/09/2022/1469/R3 segment_id=1485484 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=332 segment_code=P/FR/FP/09/2022/1472/R3 segment_id=1485462 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=333 policy_number=P/Misc/SME/07/2025/4802
+[ERROR] request_id=334 segment_code=P/FR/FP/10/2021/4986/R3 segment_id=1485491 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=338 segment_code=P/FR/FP/10/2022/5184/R3 segment_id=1485501 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=339 policy_number=P/MOT/CPM/02/2025/46364
+[ERROR] request_id=340 segment_code=P/MOT/CPM/01/2020/56516/R4-E2 segment_id=1485504 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=343 segment_code=P/FR/FP/10/2022/5185/R3 segment_id=1485508 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=344 segment_code=P/FR/FP/10/2022/5186/R3 segment_id=1485509 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=345 segment_code=P/Misc/SME/01/2025/89710 segment_id=1485494 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=347 segment_code=P/Misc/SME/01/2025/89711 segment_id=1485498 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=350 segment_code=P/FR/HC/05/2021/575/R4 segment_id=1485170 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=351 segment_code=P/FR/FP/01/2025/77116-E2 segment_id=1485514 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=356 segment_code=C/01/Misc/0CR/04/2025/00025 segment_id=739601 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=357 segment_code=01-2025-FR-FP-5131 segment_id=1484584 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=358 segment_code=P/MOT/CPM/01/2025/80837 segment_id=1485518 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=359 segment_code=P/MOT/CPM/01/2025/80839 segment_id=1485535 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=361 segment_code=P/MOT/CPM/01/2022/75104/R2 segment_id=1485536 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=363 segment_code=P/MAR/MC/04/2025/792 segment_id=1485487 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=364 segment_code=P/MOT/CPM/01/2025/80811-E1 segment_id=1485528 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=365 segment_code=01-2025-FR-FP-5132 segment_id=1484592 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=10179 segment_code=P/MOT/CPM/01/2016/39208/R9 segment_id=1495384 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=43 segment_code=P/GA/FG/01/2025/748869 segment_id=1485079 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=47 policy_number=P/Misc/SME/01/2025/89695
+[INSERTED] request_id=50 policy_number=P/FR/FP/03/2022/53851/R3
+[ERROR] request_id=60 segment_code=P/MOT/CPM/01/2024/77917/R1 segment_id=1485165 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=65 segment_code=P/MAR/MC/04/2025/789 segment_id=1485129 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=77 segment_code=P/MOT/CPM/01/2021/60521/R4 segment_id=1485207 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=90 policy_number=P/MOT/CPM/01/2023/74835/R2
+[ERROR] request_id=91 segment_code=P/MOT/CPM/01/2025/80822 segment_id=1485216 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=93 segment_code=P/GA/FG/01/2025/748873 segment_id=1485150 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=95 policy_number=P/Misc/SME/07/2025/4801
+[ERROR] request_id=108 segment_code=C/01/Misc/0CR/01/2025/11004 segment_id=739470 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=109 segment_code=P/MOT/CPM/01/2025/80824 segment_id=1485228 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=112 segment_code=P/GA/CDTAX/01/2025/748872 segment_id=1485120 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=115 segment_code=P/GA/FG/01/2025/748874 segment_id=1485181 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=117 policy_number=P/MOT/CCM/01/2022/14761/R2
+[ERROR] request_id=119 segment_code=P/GA/FG/01/2025/748876 segment_id=1485218 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=121 segment_code=P/MOT/CPM/11/2025/46426 segment_id=1485186 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=129 policy_number=P/MOT/CPM/01/2025/80825
+[ERROR] request_id=132 segment_code=P/Misc/SME/03/2025/110261 segment_id=1485287 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=133 segment_code=P/Misc/SME/03/2025/110260 segment_id=1485117 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=139 segment_code=P/FR/FP/03/2024/90736/R1 segment_id=1485298 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=144 segment_code=P/FR/FP/01/2025/77196-E1 segment_id=1485306 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=145 policy_number=P/MOT/CPM/04/2024/3858/R1
+[ERROR] request_id=146 segment_code=P/FR/FP/03/2024/90734/R1 segment_id=1485309 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=147 policy_number=P/FR/FP/01/2025/77197
+[INSERTED] request_id=151 policy_number=P/FR/FP/03/2025/96684
+[ERROR] request_id=156 segment_code=P/MOT/CPM/01/2021/69905/R3 segment_id=1485329 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=166 policy_number=P/FR/FP/01/2025/77200
+[INSERTED] request_id=167 policy_number=P/FR/FP/01/2025/77199
+[ERROR] request_id=193 segment_code=P/MOT/CPM/01/2025/80830-E1 segment_id=1485382 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=194 policy_number=P/FR/FP/01/2025/77203
+[ERROR] request_id=195 segment_code=P/FR/FP/02/2019/8677/R1 segment_id=1485374 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=196 segment_code=P/MOT/CPM/01/2023/74836/R2 segment_id=1485378 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=202 segment_code=P/GA/FG/01/2025/748887 segment_id=1485391 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=203 segment_code=P/Misc/SME/01/2025/89696-E1 segment_id=1485394 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=205 policy_number=P/GA/FG/01/2025/748889
+[ERROR] request_id=210 segment_code=P/GA/FG/01/2025/748890 segment_id=1485398 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=212 segment_code=P/GA/FG/01/2025/748879 segment_id=1485286 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=220 segment_code=01-2025-FR-FP-5116 segment_id=1484528 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=264 segment_code=01-2025-Misc-cpl-0047 segment_id=1485324 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=278 segment_code=01-2025-MOT-CCM-8502 segment_id=1484667 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=304 policy_number=P/MOT/CPM/01/2017/41070/R8
+[ERROR] request_id=311 segment_code=P/FR/FP/01/2021/70833/R3 segment_id=1485437 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=314 segment_code=P/MOT/CPM/01/2021/60521/R4-E2 segment_id=1485455 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=315 segment_code=P/Misc/SME/01/2025/89707 segment_id=1485452 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=322 policy_number=P/Misc/SME/01/2025/89708
+[INSERTED] request_id=328 policy_number=P/GA/PL/01/2024/748387/R2
+[ERROR] request_id=336 segment_code=P/MOT/CPM/01/2025/80835 segment_id=1485495 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=341 segment_code=P/Misc/CR/01/2024/87499-E1 segment_id=1485505 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=342 segment_code=P/Misc/SME/01/2025/89709 segment_id=1485483 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=346 policy_number=P/MOT/CPM/01/2025/80836
+[ERROR] request_id=348 segment_code=P/MOT/CPM/01/2024/77698/R1 segment_id=1485512 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=352 segment_code=P/MOT/CPM/01/2024/78754-E1 segment_id=1485516 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=353 segment_code=P/INL/INL/01/2021/1506/R3 segment_id=1485515 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=362 segment_code=P/MOT/CPM/01/2025/80835-E1 segment_id=1485534 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=367 segment_code=01-2025-FR-FP-5133 segment_id=1484597 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=10184 segment_code=P/FR/FP/03/2023/90123/R1 segment_id=1495380 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=45 segment_code=P/MOT/CPM/01/2024/77654/R1 segment_id=1485103 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=49 segment_code=P/FR/FP/01/2023/75593-E24 segment_id=1485124 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=57 segment_code=P/MOT/CPM/01/2025/80820 segment_id=1485160 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=61 segment_code=P/MOT/CPM/01/2024/77682/R1 segment_id=1485161 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=68 segment_code=P/MOT/CPM/01/2022/69570/R3 segment_id=1485178 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=69 segment_code=P/FR/FP/07/2019/540/R1 segment_id=1485121 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=71 segment_code=P/MOT/CPM/01/2024/77682/R1-E1 segment_id=1485194 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=72 policy_number=P/FR/FP/03/2025/96683
+[INSERTED] request_id=78 policy_number=P/MOT/CPM/01/2025/80821
+[ERROR] request_id=96 segment_code=P/MOT/CPM/01/2025/80823 segment_id=1485226 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=104 segment_code=P/GA/CDTAX/01/2025/748870 segment_id=1485081 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=105 segment_code=P/MOT/CPM/01/2023/74901/R2 segment_id=1485239 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=106 segment_code=P/FR/FP/02/2019/8468/R5 segment_id=1485208 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=123 policy_number=P/MOT/CPM/01/2025/80826
+[ERROR] request_id=130 segment_code=P/MOT/CPM/01/2021/60521/R4-E1 segment_id=1485289 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=137 segment_code=P/MOT/CPM/11/2022/3848/R2-E1 segment_id=1485262 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=140 policy_number=P/MOT/CCM/01/2025/15339
+[ERROR] request_id=141 segment_code=P/Misc/SME/03/2025/110262 segment_id=1485295 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=148 segment_code=P/Misc/SME/03/2025/110263 segment_id=1485317 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=149 segment_code=P/FR/FP/01/2025/77198 segment_id=1485315 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=150 segment_code=P/Misc/SME/01/2025/89696 segment_id=1485143 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=152 policy_number=P/FR/FP/01/2025/77153
+[ERROR] request_id=153 segment_code=P/MOT/CPM/01/2024/77724/R1 segment_id=1485301 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=157 policy_number=P/MAR/MC/01/2025/19338
+[ERROR] request_id=160 segment_code=P/MOT/CPM/01/2022/69896/R3 segment_id=1485334 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=161 segment_code=P/Misc/SME/03/2025/110265 segment_id=1485331 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=162 policy_number=P/MOT/CPM/01/2024/77820/R1
+[ERROR] request_id=171 segment_code=P/FR/FP/04/2022/1151/R2 segment_id=1485102 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=172 policy_number=P/FR/FP/01/2025/77202
+[ERROR] request_id=173 segment_code=P/FR/FP/03/2025/96685 segment_id=1485345 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=175 segment_code=P/MOT/CPM/09/2024/447/R1 segment_id=1485322 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=176 policy_number=P/MOT/CPM/01/2017/41050/R8
+[ERROR] request_id=177 segment_code=P/FR/FP/03/2018/26644/R7 segment_id=1485361 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=181 segment_code=P/FR/FP/01/2025/77196-E1 segment_id=1485306 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=187 segment_code=P/FR/FP/10/2022/5170/R3 segment_id=1485368 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=188 segment_code=P/FR/FP/03/2024/90868/R1 segment_id=1485372 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=192 segment_code=P/GA/FG/01/2025/748882 segment_id=1485332 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=197 segment_code=P/GA/FG/01/2025/748884 segment_id=1485383 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=199 segment_code=P/GA/FG/01/2025/748885 segment_id=1485385 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=201 segment_code=P/FR/FP/03/2023/55813/R2 segment_id=1485388 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=209 segment_code=P/GA/FG/01/2025/748881 segment_id=1485307 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=214 segment_code=P/GA/FG/01/2025/748892 segment_id=1485400 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=215 segment_code=P/GA/FG/01/2025/748893 segment_id=1485401 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=219 segment_code=01-2025-FR-FP-5115 segment_id=1484515 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=245 segment_code=01-2025-GA-MICRO-0013 segment_id=1485316 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=248 segment_code=01-2025-FR-FP-5144 segment_id=1484652 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=249 segment_code=01-2025-FR-FP-5145 segment_id=1484654 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=265 segment_code=01-2025-Misc-cpl-0048 segment_id=1485359 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=267 segment_code=01-2025-GA-CT-1616 segment_id=1484829 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=268 segment_code=01-2025-GA-FG-1615 segment_id=1484824 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=52 segment_code=P/MOT/CPM/01/2025/80818 segment_id=1485144 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=54 segment_code=P/MOT/CPM/01/2022/73915/R2-E1 segment_id=1485159 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=48 policy_number=P/MOT/CPM/01/2023/74934/R2
+[ERROR] request_id=55 segment_code=P/MAR/MC/01/2025/19331 segment_id=1485131 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=56 segment_code=P/FR/FP/01/2025/77195 segment_id=1485140 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=62 policy_number=P/MOT/CPM/01/2023/75002/R2
+[ERROR] request_id=63 segment_code=P/FR/FP/03/2022/53849/R3 segment_id=1485174 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=66 segment_code=P/Misc/SME/01/2025/89699 segment_id=1485183 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=67 segment_code=P/MOT/CPM/10/2022/1763/R3 segment_id=1485172 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=74 segment_code=P/MOT/CPM/01/2022/69570/R3-E1 segment_id=1485203 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=75 policy_number=P/FR/FP/01/2025/77196
+[ERROR] request_id=76 segment_code=P/FR/FP/03/2022/55598-E1 segment_id=1485176 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=84 segment_code=P/FR/FP/01/2025/77184-E1 segment_id=1485217 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=92 policy_number=P/FR/FP/02/2019/8644/R5
+[ERROR] request_id=107 segment_code=P/FR/FP/01/2020/64893/R4-E1 segment_id=1485190 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=111 segment_code=P/FR/FP/02/2020/8823/R4 segment_id=1485252 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=114 segment_code=P/GA/CDTAX/01/2025/748871 segment_id=1485085 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=122 segment_code=P/GA/FG/01/2025/748878 segment_id=1485243 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=126 policy_number=P/FR/FP/02/2019/8544/R5
+[ERROR] request_id=128 segment_code=P/FR/FP/11/2025/316-E1 segment_id=1485116 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=131 segment_code=P/Misc/CR/04/2022/919/R2-E3 segment_id=1485283 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=136 policy_number=P/MOT/CPM/01/2025/80828
+[ERROR] request_id=143 segment_code=P/MOT/CPM/01/2022/69571/R3 segment_id=1485299 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=155 policy_number=P/MOT/CPM/01/2024/77863/R1
+[ERROR] request_id=164 segment_code=P/FR/FP/11/2025/318 segment_id=1485256 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=165 segment_code=P/MOT/CPM/01/2025/80827-E1 segment_id=1485343 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=169 policy_number=P/MOT/CPM/01/2023/74896/R2
+[INSERTED] request_id=180 policy_number=P/MOT/CPM/01/2025/80831
+[ERROR] request_id=182 segment_code=P/MOT/CPM/01/2025/80830 segment_id=1485351 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=184 segment_code=P/FR/FP/10/2020/1543/R5 segment_id=1485269 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=185 segment_code=P/FR/FP/10/2021/5158/R3 segment_id=1485247 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=186 segment_code=P/MOT/CPM/01/2025/80789-E2 segment_id=1485341 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=189 segment_code=P/MOT/CPM/01/2025/80832 segment_id=1485370 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=191 segment_code=P/MOT/CPM/01/2025/80751-E1 segment_id=1485325 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=206 segment_code=P/MED/MED/01/2022/87/R3 segment_id=1485365 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=207 segment_code=P/GA/FG/01/2025/748888 segment_id=1485393 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=213 segment_code=P/GA/FG/01/2025/748877 segment_id=1485227 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=218 segment_code=01-2025-ENG-CPM-1100 segment_id=1483660 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=230 segment_code=01-2025-FR-FP-5126 segment_id=1484572 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=231 segment_code=01-2025-FR-FP-5127 segment_id=1484577 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=260 segment_code=01-2025-FR-FP-5157 segment_id=1484698 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=269 segment_code=01-2025-GA-PL-1619 segment_id=1484837 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=270 segment_code=01-2025-INL-AINL-0303 segment_id=1484053 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=271 segment_code=01-2025-Misc-cpl-0046 segment_id=1484937 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=272 segment_code=01-2025-Misc-SME-6725 segment_id=1484945 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=273 segment_code=01-2025-Misc-SME-6726 segment_id=1484949 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=279 segment_code=01-2025-MOT-CPM-2906 segment_id=1484645 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=280 segment_code=01-2025-FR-FP-5162 segment_id=1485402 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=281 segment_code=01-2025-FR-FP-5163 segment_id=1485403 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=282 segment_code=01-2025-FR-FP-5164 segment_id=1485406 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=283 segment_code=01-2025-Misc-SME-6730 segment_id=1485302 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=370 segment_code=P/GA/CDTAX/02/2022/11126/R3 segment_id=1485232 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=373 segment_code=P/FR/FP/03/2024/90700/R1 segment_id=1485544 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=376 segment_code=P/FR/FP/01/2018/49117/R2 segment_id=1485521 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=380 segment_code=P/MOT/CPM/01/2024/77734/R1 segment_id=1485547 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=383 policy_number=P/Misc/SME/05/2025/339
+[ERROR] request_id=388 segment_code=01-2025-FR-FP-5151 segment_id=1484672 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=398 policy_number=P/Misc/SME/03/2025/110270
+[INSERTED] request_id=399 policy_number=P/MOT/CPM/01/2025/80840
+[ERROR] request_id=400 segment_code=P/FR/FP/07/2024/2356/R1 segment_id=1485560 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=401 segment_code=01-2025-FR-FP-5158 segment_id=1484709 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=406 segment_code=P/FR/FP/01/2023/75229-E42 segment_id=1485562 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=415 segment_code=01-2025-FR-FP-5143 segment_id=1484650 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=418 segment_code=C/01/MOT/CPM/01/2025/65576 segment_id=737958 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=428 segment_code=P/Misc/SME/03/2025/110267 segment_id=1485460 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=432 segment_code=P/Misc/SME/03/2025/110275 segment_id=1485576 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=437 policy_number=P/FR/FP/03/2024/90557/R1
+[ERROR] request_id=447 segment_code=01-2025-FR-FP-5120 segment_id=1484557 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=448 segment_code=01-2025-FR-FP-5124 segment_id=1484565 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=449 segment_code=01-2025-FR-FP-5118 segment_id=1484544 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=451 segment_code=01-2025-FR-FP-5117 segment_id=1484540 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=453 segment_code=01-2025-FR-FP-5121 segment_id=1484559 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=455 segment_code=P/MOT/CPM/01/2025/80842 segment_id=1485585 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=467 segment_code=P/FR/FP/10/2021/3962/R4 segment_id=1485571 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=494 segment_code=P/FR/FP/03/2022/53705/R3 segment_id=1485593 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=498 segment_code=P/Misc/CR/01/2022/81850/R4-E1 segment_id=1485622 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=500 policy_number=P/MOT/CPM/02/2023/12081/R2
+[INSERTED] request_id=516 policy_number=P/MAR/MC/01/2025/19337
+[INSERTED] request_id=520 policy_number=P/MAR/MC/01/2025/19340
+[ERROR] request_id=523 segment_code=P/Misc/CR/01/2017/45959/R10-E1 segment_id=1485650 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=525 segment_code=P/FR/FP/02/2019/8693/R5 segment_id=1485648 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=526 segment_code=P/MOT/CPM/01/2024/76427/R1-E8 segment_id=1485647 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=527 policy_number=P/MAR/MC/01/2025/19336
+[INSERTED] request_id=541 policy_number=P/FR/FP/01/2025/77208
+[ERROR] request_id=556 segment_code=P/MED/MED/01/2022/128/R3 segment_id=1485680 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=564 segment_code=P/MOT/CPM/01/2024/77738/R1 segment_id=1485720 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=565 policy_number=P/FR/FP/01/2017/33224/R7
+[ERROR] request_id=569 segment_code=P/FR/FP/02/2020/9218/R4 segment_id=1485708 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=581 segment_code=P/MOT/CPM/01/2025/80817-E1 segment_id=1485750 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=594 segment_code=P/MAR/MC/01/2025/18526-E2 segment_id=1485717 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=610 segment_code=P/MOT/CPM/15/2021/310/R4 segment_id=1485690 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=624 segment_code=P/Misc/SME/03/2025/110282 segment_id=1485751 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=629 segment_code=P/MOT/CPM/01/2024/77754/R1 segment_id=1485762 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=713 segment_code=C/01/Misc/0CR/01/2025/10808 segment_id=739911 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=743 segment_code=P/FR/FP/03/2024/90574/R1 segment_id=1485841 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=746 segment_code=P/FR/FP/03/2024/90628/R1 segment_id=1485847 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=749 policy_number=P/Misc/SME/03/2025/110280
+[ERROR] request_id=751 segment_code=P/ENG/CAR/01/2023/2445-E6 segment_id=1485706 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=762 policy_number=P/FR/FP/03/2024/90723/R1
+[ERROR] request_id=802 segment_code=C/01/MOT/CPM/01/2025/65671 segment_id=738576 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=803 segment_code=P/FR/FP/07/2025/2492-E1 segment_id=1485885 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=812 segment_code=P/MOT/CPM/01/2024/77756/R1 segment_id=1485887 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=848 segment_code=C/01/MOT/CPM/01/2025/65494 segment_id=739904 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=857 segment_code=P/MOT/CPM/15/2025/42837 segment_id=1485950 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=859 segment_code=P/FR/FP/01/2025/77213 segment_id=1485977 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=866 segment_code=C/01/MOT/CCM/11/2025/01331 segment_id=739214 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=867 segment_code=P/ENG/EEI/01/2017/600/R7-E14 segment_id=1479719 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=868 segment_code=P/MOT/CPM/01/2025/80866 segment_id=1485992 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=870 segment_code=C/01/MOT/CPM/01/2025/65637 segment_id=739209 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=871 segment_code=C/01/MOT/CPM/01/2025/65364 segment_id=739218 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=10185 segment_code=P/FR/FP/01/2021/70879/R3 segment_id=1495386 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=10198 segment_code=P/Misc/CR/01/2023/85119/R1-E1 segment_id=1495158 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=369 segment_code=P/FR/FP/02/2021/10142/R3 segment_id=1485292 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=377 policy_number=P/Misc/SME/03/2025/110268
+[ERROR] request_id=381 segment_code=C/01/MOT/CCM/11/2025/01299 segment_id=739394 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=382 segment_code=P/MOT/CPM/01/2021/69862/R3 segment_id=1485549 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=385 segment_code=P/MOT/CPM/01/2025/80838-E1 segment_id=1485551 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=386 segment_code=P/MOT/CPM/01/2025/80811-E2 segment_id=1485550 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=387 segment_code=01-2025-FR-FP-5150 segment_id=1484670 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=404 segment_code=01-2025-FR-FP-5129 segment_id=1484582 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=405 policy_number=P/MOT/CPM/01/2023/74733/R2
+[ERROR] request_id=408 segment_code=01-2025-FR-FP-5159 segment_id=1484713 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=409 segment_code=01-2025-FR-FP-5160 segment_id=1484716 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=410 segment_code=01-2025-FR-FP-5141 segment_id=1484640 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=411 segment_code=C/01/MOT/CPM/01/2025/65288 segment_id=738138 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=412 segment_code=01-2025-FR-FP-5139 segment_id=1484619 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=413 segment_code=01-2025-FR-FP-5140 segment_id=1484622 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=414 segment_code=01-2025-FR-FP-5142 segment_id=1484646 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=420 policy_number=P/Misc/SME/03/2025/110272
+[ERROR] request_id=423 segment_code=P/Misc/CR/01/2020/72351-E8 segment_id=1485545 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=426 segment_code=P/Misc/SME/03/2025/110273 segment_id=1485566 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=427 segment_code=P/FR/FP/01/2025/77115-E1 segment_id=1485558 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=435 segment_code=P/Misc/SME/07/2025/4804 segment_id=1485575 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=441 segment_code=P/Misc/SME/03/2025/110276 segment_id=1485584 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=442 segment_code=P/FR/FP/15/2020/139/R4 segment_id=1485471 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=443 segment_code=01-2025-FR-FP-5154 segment_id=1484682 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=464 segment_code=P/FR/FP/10/2022/5195/R3 segment_id=1485583 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=465 segment_code=P/FR/FP/10/2022/5172/R3 segment_id=1485582 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=469 segment_code=P/MOT/CPM/04/2024/3864/R1 segment_id=1485596 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=470 policy_number=P/MOT/CPM/15/2025/42834
+[ERROR] request_id=475 segment_code=P/Misc/SME/01/2025/89695-E1 segment_id=1485482 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=483 policy_number=P/MOT/CPM/01/2025/80845
+[ERROR] request_id=488 segment_code=P/FR/FP/02/2021/10142/R3-E1 segment_id=1485605 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=489 segment_code=P/MOT/CPM/01/2025/80846 segment_id=1485608 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=497 segment_code=P/Misc/SME/11/2025/95-E1 segment_id=1485619 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=499 segment_code=P/FR/FP/01/2023/75593-E25 segment_id=1485626 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=503 segment_code=P/MOT/CPM/01/2024/77809/R1 segment_id=1485625 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=507 policy_number=P/FR/FP/01/2025/77205
+[INSERTED] request_id=512 policy_number=P/MOT/CPM/01/2022/74800/R2
+[ERROR] request_id=513 segment_code=P/MOT/CPM/01/2021/69917/R3-E1 segment_id=1485644 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=514 segment_code=P/MOT/CPM/01/2023/74803/R2 segment_id=1485601 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=518 policy_number=P/MAR/MC/01/2025/19339
+[ERROR] request_id=521 segment_code=P/MAR/MC/01/2025/19333 segment_id=1485230 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=524 policy_number=P/MAR/MC/01/2025/19335
+[INSERTED] request_id=531 policy_number=P/MOT/CPM/04/2023/3645/R2
+[ERROR] request_id=532 segment_code=P/Misc/SME/02/2025/76009-E1 segment_id=1485657 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=536 segment_code=P/MED/MED/01/2025/427 segment_id=1485613 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=540 segment_code=P/FR/BL/01/2013/4815/R12 segment_id=1485128 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=558 segment_code=P/Misc/SME/01/2025/89712 segment_id=1485620 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=566 segment_code=P/MOT/CPM/01/2022/70946/R2-E2 segment_id=1485727 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=577 segment_code=P/MOT/CPM/01/2023/74815/R2 segment_id=1485709 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=586 segment_code=P/MAR/MC/01/2025/19161-E2 segment_id=1485693 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=587 segment_code=P/MOT/CPM/01/2025/80851 segment_id=1485740 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=603 policy_number=P/MOT/CPM/11/2025/46427
+[ERROR] request_id=605 segment_code=P/FR/BL/10/2020/2153/R5 segment_id=1485758 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=612 segment_code=P/FR/FP/01/2023/75634/R1-E6 segment_id=1485771 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=613 segment_code=P/MOT/CPM/15/2024/42453/R1-E2 segment_id=1485756 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=625 segment_code=P/FR/FP/03/2025/96688 segment_id=1485775 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=626 segment_code=P/MOT/CPM/01/2025/80850-E1 segment_id=1485784 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=630 segment_code=P/FR/FP/02/2020/9125/R4 segment_id=1485789 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=631 segment_code=P/HULL/PI/01/2025/310 segment_id=1485759 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=637 segment_code=C/01/MOT/CPM/01/2025/65297 segment_id=736469 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=10199 segment_code=P/Misc/CR/01/2023/85118/R1-E1 segment_id=1495180 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=10201 segment_code=P/GA/CT/01/2023/747926/R2-E1 segment_id=1495403 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=434 policy_number=P/MOT/CPM/02/2024/45804/R1
+[ERROR] request_id=456 segment_code=P/Misc/SME/07/2025/4805 segment_id=1485589 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=457 policy_number=P/MOT/CPM/01/2025/80843
+[INSERTED] request_id=460 policy_number=P/MOT/CPM/01/2025/80841
+[ERROR] request_id=473 segment_code=P/FR/FP/01/2024/75718/R1-E1 segment_id=1485586 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=478 segment_code=C/01/MOT/CPM/01/2025/65350 segment_id=738033 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=480 policy_number=P/MOT/CPM/01/2021/60690/R4
+[ERROR] request_id=490 segment_code=P/GA/CDTAX/02/2022/11126/R3-E1 segment_id=1485611 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=492 segment_code=P/MOT/CCM/01/2024/15065/R1 segment_id=1485617 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=504 segment_code=P/MOT/CPM/01/2025/80777-E1 segment_id=1485630 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=517 segment_code=P/FR/FP/01/2024/75697/R1 segment_id=1485489 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=538 policy_number=P/FR/FP/01/2013/4813/R12
+[INSERTED] request_id=539 policy_number=P/FR/FP/01/2024/75690/R1
+[ERROR] request_id=548 segment_code=P/FR/PAR/01/2025/77207 segment_id=1485636 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=561 segment_code=P/Misc/SME/01/2025/89720 segment_id=1485692 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=572 segment_code=P/FR/BL/10/2019/1115/R5 segment_id=1485702 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=573 segment_code=P/Misc/SME/16/2025/269-E1 segment_id=1485271 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=578 segment_code=P/MOT/CPM/01/2024/77724/R1-E1 segment_id=1485738 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=590 segment_code=P/MAR/MC/01/2025/19288-E1 segment_id=1485704 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=600 policy_number=P/ENG/CAR/01/2025/3064
+[ERROR] request_id=609 segment_code=P/MOT/CPM/15/2025/42835 segment_id=1485718 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=622 segment_code=P/Misc/SME/03/2025/110281 segment_id=1485746 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=638 segment_code=C/01/MOT/CPM/01/2025/65435 segment_id=737938 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=639 segment_code=C/01/MOT/CPM/02/2025/05229 segment_id=739910 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=640 segment_code=C/01/MOT/CCM/01/2025/65696 segment_id=738707 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=641 segment_code=C/01/MOT/CPM/01/2025/65508 segment_id=736263 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=642 segment_code=C/01/MOT/CPM/01/2025/65466 segment_id=736015 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=643 segment_code=C/01/MOT/CPM/01/2024/62808 segment_id=737043 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=644 segment_code=C/01/MOT/CCM/02/2025/05228 segment_id=737988 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=645 segment_code=C/01/MOT/CPM/01/2025/65694 segment_id=738730 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=646 segment_code=C/01/MOT/CPM/15/2025/00484 segment_id=739072 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=647 segment_code=C/01/MOT/CCM/01/2025/65686 segment_id=738812 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=648 segment_code=C/01/MOT/CPM/01/2025/65474 segment_id=736760 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=649 segment_code=C/01/MOT/CPM/01/2025/65298 segment_id=735709 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=650 segment_code=C/01/MOT/CPM/01/2025/64478 segment_id=736489 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=651 segment_code=C/01/MOT/CPM/01/2025/65628 segment_id=739412 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=652 segment_code=C/01/MOT/CCM/11/2025/01316 segment_id=739045 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=653 segment_code=C/01/MOT/CPM/01/2025/65561 segment_id=738308 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=654 segment_code=C/01/MOT/CCM/02/2025/05220 segment_id=738395 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=655 segment_code=C/01/MOT/CPM/02/2025/05234 segment_id=738968 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=656 segment_code=C/01/MOT/CPM/01/2025/65086 segment_id=736901 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=657 segment_code=C/01/MOT/CPM/01/2025/65697 segment_id=738713 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=658 segment_code=C/01/MOT/CCM/02/2025/05222 segment_id=737923 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=659 segment_code=C/01/MOT/CPM/01/2025/65593 segment_id=739048 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=660 segment_code=C/01/MOT/CPM/13/2025/00074 segment_id=738521 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=661 segment_code=C/01/MOT/CPM/02/2025/05229 segment_id=738041 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=662 segment_code=C/01/MOT/CPM/01/2025/65570 segment_id=737131 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=663 segment_code=C/01/MOT/CPM/01/2025/65628 segment_id=738099 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=664 segment_code=C/01/MOT/CPM/01/2022/56744 segment_id=731972 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=665 segment_code=C/01/MOT/CPM/05/2025/10899 segment_id=738367 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=666 segment_code=C/01/MOT/CCM/01/2025/65690 segment_id=738795 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=667 segment_code=C/01/MOT/CPM/02/2025/05229 segment_id=739912 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=669 segment_code=C/01/MOT/CPM/01/2025/65691 segment_id=739158 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=670 segment_code=C/01/MOT/CPM/01/2025/65611 segment_id=738912 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=671 segment_code=C/01/MOT/CPM/01/2025/65526 segment_id=737886 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=672 segment_code=C/01/MOT/CPM/01/2025/65662 segment_id=738206 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=673 segment_code=C/01/MOT/CPM/01/2025/65224 segment_id=737564 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=674 segment_code=C/01/MOT/CPM/01/2025/65526 segment_id=739443 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=675 segment_code=C/01/MOT/CPM/01/2025/65487 segment_id=737358 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=10157 segment_code=P/Misc/CR/01/2024/86971-E2 segment_id=1495327 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=384 policy_number=P/Misc/SME/03/2025/110269
+[ERROR] request_id=392 segment_code=P/Misc/SME/07/2025/4803 segment_id=1485527 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=417 segment_code=C/01/MOT/CPM/01/2025/65623 segment_id=737973 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=424 segment_code=P/MOT/CPM/01/2021/61714/R3-E2 segment_id=1485572 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=430 segment_code=P/FR/FP/03/2025/96686 segment_id=1485480 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=445 segment_code=01-2025-FR-FP-5148 segment_id=1484663 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=446 segment_code=01-2025-FR-FP-5122 segment_id=1484560 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=506 segment_code=P/Misc/SME/02/2025/76297 segment_id=1485628 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=537 segment_code=P/FR/FP/01/2022/74150-E95 segment_id=1485655 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=545 segment_code=P/Misc/SME/01/2025/89715 segment_id=1485637 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=551 segment_code=P/Misc/CR/01/2020/72867-E12 segment_id=1485670 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=555 segment_code=P/MED/MED/01/2022/127/R3 segment_id=1485681 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=557 segment_code=P/MED/MED/01/2022/58/R4 segment_id=1485682 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=563 policy_number=P/FR/FP/16/2023/108/R2
+[INSERTED] request_id=601 policy_number=P/INL/INL/01/2022/1667/R2
+[ERROR] request_id=611 segment_code=P/MOT/CPM/01/2021/65640/R3-E5 segment_id=1485774 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=615 segment_code=P/MOT/CPM/02/2023/45134/R2 segment_id=1485423 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=616 policy_number=P/FR/PAR/05/2024/741/R1
+[ERROR] request_id=619 segment_code=P/MOT/CPM/01/2025/80850 segment_id=1485710 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=627 segment_code=P/MOT/CPM/01/2023/74815/R2-E1 segment_id=1485786 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=635 segment_code=P/FR/FP/01/2022/74296-E80 segment_id=1485796 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=676 segment_code=C/01/MOT/CPM/05/2025/10907 segment_id=738432 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=677 segment_code=C/01/MOT/CPM/01/2025/65452 segment_id=737960 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=678 segment_code=C/01/MOT/CCM/01/2025/65457 segment_id=738076 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=679 segment_code=C/01/MOT/CCM/02/2025/05219 segment_id=737990 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=680 segment_code=C/01/MOT/CCM/01/2025/65693 segment_id=738717 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=681 segment_code=C/01/MOT/CPM/01/2025/65222 segment_id=738013 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=682 segment_code=C/01/MOT/CPM/01/2025/65615 segment_id=738711 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=683 segment_code=C/01/MOT/CPM/01/2025/65397 segment_id=736097 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=684 segment_code=C/01/MOT/CPM/01/2025/65595 segment_id=738749 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=685 segment_code=C/01/MOT/CPM/01/2025/65512 segment_id=739244 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=686 segment_code=C/01/MOT/CPM/01/2025/64925 segment_id=739801 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=687 segment_code=C/01/MOT/CPM/01/2025/65681 segment_id=739059 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=688 segment_code=C/01/MOT/CPM/01/2025/65473 segment_id=738972 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=689 segment_code=C/01/MOT/CPM/01/2025/65618 segment_id=738373 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=690 segment_code=C/01/MOT/CPM/01/2025/65652 segment_id=738733 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=691 segment_code=C/01/MOT/CPM/01/2025/65726 segment_id=739203 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=692 segment_code=C/01/MOT/CPM/01/2025/65534 segment_id=736467 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=693 segment_code=C/01/MOT/CPM/01/2024/63093 segment_id=737877 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=694 segment_code=C/01/MOT/CCM/01/2025/65698 segment_id=738793 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=695 segment_code=C/01/MOT/CPM/01/2025/65723 segment_id=739095 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=696 segment_code=C/01/MOT/CPM/11/2025/01290 segment_id=735040 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=697 segment_code=C/01/MOT/CPM/11/2025/01313 segment_id=737664 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=706 segment_code=P/MOT/CPM/01/2024/77825/R1 segment_id=1485724 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=708 segment_code=P/MOT/CPM/01/2024/77732/R1 segment_id=1485734 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=712 segment_code=C/01/Misc/0CR/01/2025/10807 segment_id=739908 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=714 segment_code=P/Misc/CR/01/2024/86561-E1 segment_id=1485688 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=721 segment_code=C/01/Misc/0CR/01/2025/10814 segment_id=739919 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=722 segment_code=C/01/Misc/0CR/01/2025/10815 segment_id=739923 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=724 segment_code=C/01/FR/0FP/01/2025/03598 segment_id=739944 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=725 segment_code=P/MOT/CPM/02/2025/46368 segment_id=1485787 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=726 segment_code=P/Misc/SME/10/2025/74211 segment_id=1485790 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=728 segment_code=P/Misc/SME/07/2025/4807 segment_id=1485783 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=729 segment_code=P/MOT/CPM/01/2025/80854 segment_id=1485810 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=734 segment_code=P/FR/FP/01/2023/75469-E16 segment_id=1485809 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=740 segment_code=P/MOT/CPM/01/2025/80719-E2 segment_id=1485839 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=10119 segment_code=P/Misc/CR/01/2023/84875-E78 segment_id=1495211 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=379 segment_code=01-2025-FR-FP-5149 segment_id=1484665 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=391 segment_code=01-2025-FR-FP-5155 segment_id=1484685 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=395 segment_code=P/MOT/CPM/01/2025/80839-E1 segment_id=1485559 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=396 policy_number=P/FR/FP/03/2020/47835/R4
+[ERROR] request_id=403 segment_code=01-2025-FR-FP-5128 segment_id=1484580 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=407 segment_code=01-2025-FR-FP-5130 segment_id=1484583 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=433 policy_number=P/FR/FP/03/2021/53509/R3
+[ERROR] request_id=436 segment_code=P/MOT/CPM/11/2025/46430 segment_id=1485438 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=438 segment_code=P/FR/FP/03/2024/90630/R1 segment_id=1485542 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=440 segment_code=P/FR/FP/03/2021/53610/R3 segment_id=1485587 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=458 segment_code=P/Misc/SME/03/2025/110277 segment_id=1485590 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=459 policy_number=P/Misc/SME/11/2025/105
+[ERROR] request_id=462 segment_code=P/FR/FP/10/2022/5199/R3 segment_id=1485594 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=466 segment_code=P/FR/FP/10/2021/3959/R4 segment_id=1485569 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=468 segment_code=P/Misc/SME/02/2025/76293 segment_id=1485469 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=471 segment_code=P/FR/FP/10/2019/1427/R5-E1 segment_id=1485598 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=472 segment_code=P/FR/FP/03/2025/96687 segment_id=1485597 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=474 policy_number=P/MOT/CPM/01/2025/80844
+[ERROR] request_id=505 segment_code=P/Misc/SME/03/2025/110279 segment_id=1485624 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=510 segment_code=P/Misc/SME/01/2025/89714 segment_id=1485634 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=511 segment_code=P/Misc/SME/01/2025/89713 segment_id=1485627 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=522 policy_number=P/MAR/MC/01/2025/19334
+[INSERTED] request_id=542 policy_number=P/Misc/SME/01/2025/89717
+[INSERTED] request_id=544 policy_number=P/Misc/SME/01/2025/89716
+[ERROR] request_id=553 segment_code=P/Misc/CR/01/2024/86419-E1 segment_id=1485676 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=560 segment_code=P/Misc/SME/01/2025/89718 segment_id=1485686 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=568 segment_code=P/MOT/CPM/15/2022/1125/R3-E1 segment_id=1485729 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=570 segment_code=P/MOT/CPM/01/2024/77768/R1 segment_id=1485732 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=571 segment_code=P/FR/FF/10/2019/1114/R5 segment_id=1485701 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=575 segment_code=P/Misc/SME/01/2025/89722 segment_id=1485707 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=580 segment_code=P/MOT/CPM/01/2020/60318/R4 segment_id=1485741 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=596 segment_code=P/MAR/MC/01/2025/19343 segment_id=1485725 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=597 policy_number=P/MOT/CPM/01/2025/80852
+[ERROR] request_id=598 segment_code=P/MOT/CPM/15/2024/42565/R1 segment_id=1485731 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=607 segment_code=P/MOT/CCM/01/2021/14322/R2 segment_id=1485767 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=608 policy_number=P/FR/FP/06/2025/23315
+[ERROR] request_id=621 segment_code=C/01/MOT/CPM/01/2025/65452 segment_id=737960 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=702 segment_code=P/Misc/SME/02/2025/76299 segment_id=1485753 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=703 policy_number=P/MOT/CPM/10/2021/1652/R3
+[ERROR] request_id=707 segment_code=C/01/Misc/0CR/01/2025/10804 segment_id=739902 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=716 segment_code=P/FR/FP/01/2025/77210 segment_id=1485806 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=717 segment_code=C/01/Misc/0CR/01/2025/10810 segment_id=739915 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=719 segment_code=P/MOT/CPM/01/2024/77729/R1 segment_id=1485808 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=730 segment_code=P/MOT/CPM/01/2025/80853 segment_id=1485797 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=731 segment_code=P/FR/FP/01/2025/76971-E2 segment_id=1485821 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=738 segment_code=P/Misc/SME/06/2025/74254 segment_id=1485763 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=745 segment_code=P/FR/FP/01/2022/72555-E1 segment_id=1485815 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=747 segment_code=P/MAR/MC/01/2025/19213-E1 segment_id=1485645 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=748 segment_code=P/FR/FP/03/2024/90657/R1 segment_id=1485849 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=752 policy_number=P/Misc/SME/01/2025/89728
+[INSERTED] request_id=755 policy_number=P/Misc/SME/16/2025/278
+[ERROR] request_id=758 segment_code=P/FR/FP/03/2024/90660/R1 segment_id=1485855 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=760 segment_code=P/HULL/MH/01/2020/152/R4-E1 segment_id=1485858 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=766 segment_code=P/MOT/CPM/02/2021/10699/R3 segment_id=1485857 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=767 segment_code=P/FR/FP/03/2024/90726/R1 segment_id=1485862 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=769 segment_code=P/MOT/CPM/01/2025/80857 segment_id=1485846 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=10132 policy_number=P/MOT/CPM/05/2023/30253/R2
+[ERROR] request_id=371 segment_code=P/GA/FG/02/2021/11127/R3 segment_id=1485263 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=375 segment_code=01-2025-FR-FP-5135 segment_id=1484602 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=393 segment_code=P/FR/FP/01/2025/77174-E2 segment_id=1485555 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=425 policy_number=P/Misc/SME/03/2025/110274
+[ERROR] request_id=444 segment_code=01-2025-FR-FP-5147 segment_id=1484662 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=450 segment_code=01-2025-FR-FP-5119 segment_id=1484553 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=463 segment_code=P/FR/FP/10/2022/5202/R3 segment_id=1485595 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=484 segment_code=P/Misc/SME/03/2025/110278 segment_id=1485599 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=493 segment_code=P/Misc/SME/02/2025/76296 segment_id=1485616 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=509 segment_code=P/ENG/CAR/01/2025/2954-E2 segment_id=1485502 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=515 segment_code=P/MAR/MC/01/2025/19342 segment_id=1485342 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=528 segment_code=P/MOT/CPM/01/2025/80847 segment_id=1485641 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=529 segment_code=P/MED/MED/01/2023/159/R1-E1 segment_id=1485564 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=533 segment_code=P/Misc/SME/01/2025/89688-E1 segment_id=1485610 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=535 policy_number=P/ENG/CAR/01/2025/2954/R1
+[INSERTED] request_id=562 policy_number=P/Misc/SME/01/2025/89721
+[ERROR] request_id=576 segment_code=P/MOT/CCM/01/2024/15054/R1 segment_id=1485703 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=582 segment_code=P/FR/FP/01/2024/76271-E1 segment_id=1485747 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=583 segment_code=P/FR/FP/01/2018/48832/R6 segment_id=1485745 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=591 policy_number=01-2025-FR-FP-5167
+[ERROR] request_id=595 segment_code=P/MAR/MC/01/2025/19344 segment_id=1485736 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=604 segment_code=P/FR/FP/03/2018/38016/R6 segment_id=1485757 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=632 segment_code=P/MOT/CPM/01/2025/80849 segment_id=1485699 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=700 policy_number=P/MOT/CPM/01/2019/49013/R6
+[ERROR] request_id=701 segment_code=P/FR/FP/01/2019/57021/R5-E3 segment_id=1485801 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=723 segment_code=P/FR/FP/02/2018/7095/R6-E1 segment_id=1485814 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=733 segment_code=P/FR/FP/01/2023/74500-E37 segment_id=1485805 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=735 segment_code=P/MOT/CPM/01/2021/61073/R4 segment_id=1485794 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=753 segment_code=P/Misc/SME/01/2025/89726 segment_id=1485828 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=754 segment_code=P/FR/FP/03/2024/90668/R1 segment_id=1485853 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=763 segment_code=P/FR/FP/04/2020/814/R4-E1 segment_id=1485840 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=764 segment_code=P/FR/FP/01/2025/77211 segment_id=1485830 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=765 segment_code=P/GA/FG/01/2020/68200/R2-E22 segment_id=1485854 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=770 segment_code=P/MOT/CPM/01/2025/80856 segment_id=1485838 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=771 segment_code=P/FR/FP/03/2024/90728/R1 segment_id=1485865 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=772 segment_code=P/Misc/SME/03/2025/110283 segment_id=1485778 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=773 segment_code=P/FR/FP/03/2024/90822/R1 segment_id=1485868 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=774 segment_code=P/HULL/MH/01/2021/169/R3-E1 segment_id=1485867 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=775 segment_code=P/MOT/CPM/04/2024/3859/R1 segment_id=1485863 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=776 segment_code=P/Misc/SME/03/2025/110286 segment_id=1485864 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=777 segment_code=P/MOT/CPM/01/2017/42176/R8-E4 segment_id=1485834 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=778 segment_code=P/MOT/CPM/01/2022/70000/R3 segment_id=1485869 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=779 segment_code=P/Misc/SME/01/2025/89727 segment_id=1485835 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=780 segment_code=P/Misc/SME/01/2025/89729 segment_id=1485842 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=784 segment_code=P/MOT/CPM/01/2025/80710-E2 segment_id=1485877 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=785 segment_code=P/MOT/CPM/01/2023/76432/R1 segment_id=1485875 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=786 segment_code=C/01/MOT/CCM/01/2025/65459 segment_id=739804 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=788 segment_code=P/FR/FP/01/2022/72461-E1 segment_id=1485813 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=793 segment_code=P/MOT/CPM/02/2022/10846/R3 segment_id=1485824 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=799 segment_code=P/Misc/SME/03/2025/110288 segment_id=1485880 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=800 segment_code=P/MOT/CPM/01/2020/56900/R4-E2 segment_id=1485890 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=801 segment_code=C/01/MOT/CPM/01/2025/65609 segment_id=738955 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=804 segment_code=P/MOT/CPM/01/2025/80858 segment_id=1485881 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=805 segment_code=C/01/MOT/CPM/01/2025/64979 segment_id=737933 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=808 segment_code=P/GA/FG/01/2019/66672/R5-E23 segment_id=1485714 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=809 policy_number=P/Misc/SME/16/2025/279
+[ERROR] request_id=10146 segment_code=P/Misc/CR/01/2022/82192-E3 segment_id=1495341 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=378 segment_code=P/FR/FP/11/2025/318-E1 segment_id=1485522 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=397 segment_code=P/GA/FG/01/2023/748264/R1-E3 segment_id=1485179 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=402 segment_code=C/01/MOT/CPM/01/2025/65322 segment_id=737971 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=501 segment_code=P/FR/FP/01/2024/75696/R1 segment_id=1485490 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=502 segment_code=P/MOT/CPM/02/2022/10876/R3 segment_id=1485618 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=534 segment_code=P/FR/FP/01/2025/76554-E12 segment_id=1485658 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=547 segment_code=P/Misc/CR/01/2021/76164-E10 segment_id=1485663 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=552 segment_code=P/Misc/CR/01/2023/84214-E2 segment_id=1485671 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=574 segment_code=P/Misc/SME/16/2025/271-E1 segment_id=1485268 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=584 segment_code=P/FR/FF/10/2020/3440/R4 segment_id=1485743 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=585 segment_code=P/FR/BL/10/2020/3441/R4 segment_id=1485742 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=589 segment_code=P/MAR/MC/01/2025/19266-E1 segment_id=1485700 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=617 segment_code=C/01/MOT/CPM/01/2025/64925 segment_id=737888 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=628 segment_code=P/Misc/SME/03/2025/110284 segment_id=1485782 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=715 segment_code=C/01/Misc/0CR/01/2025/10809 segment_id=739913 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=742 segment_code=P/FR/FP/03/2021/53345/R3-E1 segment_id=1485837 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=782 segment_code=P/Misc/SME/01/2025/89730 segment_id=1485845 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=789 segment_code=P/FR/FP/02/2020/8765/R5 segment_id=1485848 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=797 segment_code=P/MOT/CPM/11/2023/5368/R2 segment_id=1485861 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=798 segment_code=P/Misc/SME/03/2025/110287 segment_id=1485878 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=811 segment_code=P/MOT/CPM/01/2025/80859 segment_id=1485892 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=816 segment_code=P/Misc/SME/03/2025/110289 segment_id=1485903 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=817 segment_code=P/FR/FP/16/2023/113-E1 segment_id=1485896 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=818 segment_code=P/ENG/CAR/01/2019/1087-E22 segment_id=1485711 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=819 segment_code=P/GA/CT/01/2019/66676/R5-E22 segment_id=1485907 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=820 segment_code=P/MOT/CPM/01/2025/80749-E1 segment_id=1485912 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=821 segment_code=P/FR/FP/03/2015/13326/R9 segment_id=1485915 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=822 segment_code=P/FR/PAR/01/2025/77008-E1 segment_id=1485913 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=823 segment_code=P/MOT/CPM/01/2025/80292-E1 segment_id=1485917 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=825 segment_code=P/MOT/CPM/02/2022/10765/R3 segment_id=1485807 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=828 segment_code=P/ENG/EAR/01/2024/2600-E2 segment_id=1485445 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=829 segment_code=C/01/MOT/CPM/01/2025/65754 segment_id=739992 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=830 segment_code=C/01/MOT/CPM/01/2025/65772 segment_id=739990 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=832 segment_code=C/01/MOT/CPM/01/2025/65755 segment_id=739988 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=833 policy_number=P/MOT/CPM/01/2025/80862
+[ERROR] request_id=834 segment_code=P/FR/FP/06/2022/3018/R3 segment_id=1485914 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=835 policy_number=P/MOT/CPM/02/2023/45058/R2
+[ERROR] request_id=837 segment_code=P/FR/FP/01/2025/76826-E11 segment_id=1485924 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=840 segment_code=P/MAR/MC/01/2025/19346 segment_id=1485871 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=841 policy_number=P/ENG/CPM/01/2022/1709/R3
+[ERROR] request_id=842 segment_code=P/Misc/CR/01/2024/86561-E2 segment_id=1485886 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=843 segment_code=P/Misc/CR/01/2024/86560-E2 segment_id=1485894 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=844 segment_code=P/FR/FP/03/2021/50600/R4 segment_id=1485934 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=845 segment_code=C/01/MOT/CCM/01/2025/65668 segment_id=739853 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=846 segment_code=P/Misc/SME/03/2025/110291 segment_id=1485936 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=852 segment_code=P/Misc/SME/01/2025/89725 segment_id=1485803 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=853 segment_code=P/MOT/CPM/02/2022/10745/R3 segment_id=1485976 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[ERROR] request_id=854 segment_code=P/MOT/CPM/15/2025/42836 segment_id=1485949 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
+[INSERTED] request_id=856 policy_number=P/Misc/SME/03/2025/110294
+[ERROR] request_id=858 segment_code=C/01/MOT/CCM/02/2025/05235 segment_id=739603 error=ORA-00904: "P"."INTERNAL_REF_NO": invalid identifier
+Help: https://docs.oracle.com/error-help/db/ora-00904/
